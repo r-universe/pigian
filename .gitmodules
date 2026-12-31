@@ -29,6 +29,9 @@
 [submodule "jenga"]
 	path = jenga
 	url = https://github.com/cran/jenga
+[submodule "kyma"]
+	path = kyma
+	url = https://github.com/cran/kyma
 [submodule "lambdaTS"]
 	path = lambdaTS
 	url = https://github.com/cran/lambdaTS
